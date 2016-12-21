@@ -13,5 +13,6 @@
 
 ---
 
-強調
-
+これは*強調１*と**強調２です**。*強調１機能しなくね？？*
+I am *test*. This is **emphasis**
+`my function`
